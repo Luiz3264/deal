@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #000000;
+  --fg: #ffffff;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #ffffff;
+    --fg: #000000;
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: monospace;
+  user-select: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:active {
+  color: gray;
+}
+
+::selection {
+  background: gray;
+}
+
+input:focus {
+  outline: none;
+}
+
+input::placeholder {
+  color: gray;
+}
